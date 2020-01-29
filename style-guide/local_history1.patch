@@ -1,0 +1,19 @@
+Index: src/app/app.component.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/app.component.html	(date 1579911578175)
++++ src/app/app.component.html	(date 1579911578175)
+@@ -24,9 +24,9 @@
+       </mat-list-item>
+ 
+       <mat-list-item>
+-
+-        <mat-icon mat-list-icon>home</mat-icon>
+         <p matLine *ngIf="isExpanded">Home</p>
++        <mat-icon mat-list-icon>home</mat-icon>
++
+       </mat-list-item>
+ 
+ 

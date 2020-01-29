@@ -1,0 +1,23 @@
+Index: src/app/app.component.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/app.component.html	(date 1580168450157)
++++ src/app/app.component.html	(date 1580168450157)
+@@ -37,13 +37,11 @@
+           <fa-icon [icon]="faFileAlt"></fa-icon>
+         </mat-icon>
+ 
+-        <p matLine *ngIf="isExpanded">  <fa-icon [icon]="faFileAlt"></fa-icon> Forms</p>
+-
+-        <i class="fas fa-file-alt"></i>
++        <p *ngIf="isExpanded">  <fa-icon [icon]="faFileAlt"></fa-icon> Forms</p>
+ 
+ 
+ 
+-        <!--          <fa-icon [icon]="faFileAlt"></fa-icon>-->
++<!--          <fa-icon [icon]="faFileAlt"></fa-icon>-->
+ <!--        <p matLine *ngIf="isExpanded">Forms</p>-->
+       </mat-list-item>
+ 

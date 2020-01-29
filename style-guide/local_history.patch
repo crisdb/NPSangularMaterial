@@ -1,0 +1,124 @@
+Index: src/app/app.component.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/app.component.html	(date 1579899060507)
++++ src/app/app.component.html	(date 1579899060507)
+@@ -1,13 +1,8 @@
+-<!--<mat-toolbar>-->
+-<!--  <button (click)="sidenav.toggle()">  <fa-icon [icon]="faBars"></fa-icon></button>-->
+-<!--</mat-toolbar>-->
+-<!--<mat-sidenav-container [hasBackdrop]="false">-->
+-<!--  <mat-sidenav #sidenav mode="side" [(opened)]="opened"> sidenav</mat-sidenav>-->
+-<!--  <mat-sidenav-content>main-->
+-<!--  </mat-sidenav-content>-->
+-<!--</mat-sidenav-container>-->
+-<!--&lt;!&ndash;<router-outlet></router-outlet>&ndash;&gt;-->
+-<fa-icon [icon]="faCoffee"></fa-icon>
++<mat-toolbar>
++  <button (click)="sidenav.toggle()">  <fa-icon [icon]="faBars"></fa-icon></button>
++</mat-toolbar>
++
++
+ 
+ <mat-sidenav-container class="example-container" autosize>
+   <mat-sidenav #sidenav class="example-sidenav" mode="side" opened="true">
+@@ -27,7 +22,7 @@
+   </mat-sidenav>
+ 
+   <div class="example-sidenav-content">
+-    Main content that resizes properly
++    Main content
+   </div>
+ 
+ </mat-sidenav-container>
+Index: src/app/app.component.scss
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/app.component.scss	(date 1579899060505)
++++ src/app/app.component.scss	(date 1579899060505)
+@@ -21,7 +21,7 @@
+ //.mat-drawer-backdrop.mat-drawer-shown {
+ //  background-color: white;
+ //}
+-.container {
++.example-container {
+   width: 500px;
+   height: 300px;
+   border: 1px solid rgba(0, 0, 0, 0.5);
+Index: src/app/sidenav-autosize-component.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/sidenav-autosize-component.ts	(date 1579899060502)
++++ src/app/sidenav-autosize-component.ts	(date 1579899060502)
+@@ -6,7 +6,7 @@
+ @Component({
+   selector: 'app-sidenav-autosize-component',
+   templateUrl: 'sidenav-autosize-component.html',
+-  styleUrls: ['sidenav-autosize-component.css'],
++  styleUrls: ['sidenav-autosize-compoent.css'],
+ })
+ export class SidenavAutosizeComponent {
+   isExpanded = false;
+Index: src/app/sidenav-autosize-component.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+--- src/app/sidenav-autosize-component.html	(date 1579899060498)
++++ src/app/sidenav-autosize-component.html	(date 1579899060498)
+@@ -1,27 +1,27 @@
+-<!--<mat-sidenav-container class="example-container" autosize>-->
+-<!--  <mat-sidenav #sidenav class="example-sidenav" mode="side" opened="true">-->
++<mat-sidenav-container class="container" autosize>
++  <mat-sidenav #sidenav class="example-sidenav" mode="side" opened="true">
+ 
+-<!--    <mat-nav-list>-->
+-<!--      <mat-list-item>-->
+-<!--        <button mat-icon-button (click)="isExpanded = !isExpanded">-->
+-<!--          <mat-icon *ngIf="!isExpanded">chevron_right</mat-icon>-->
+-<!--          <mat-icon *ngIf="isExpanded">chevron_left</mat-icon>-->
+-<!--        </button>-->
+-<!--      </mat-list-item>-->
+-<!--      <mat-list-item>-->
+-<!--       <mat-icon mat-list-icon>home</mat-icon>-->
+-<!--         <p matLine *ngIf="isExpanded">Home</p>-->
+-<!--      </mat-list-item>-->
+-<!--    </mat-nav-list>-->
+-<!--  </mat-sidenav>-->
++    <mat-nav-list>
++      <mat-list-item>
++        <button mat-icon-button (click)="isExpanded = !isExpanded">
++          <mat-icon *ngIf="!isExpanded">chevron_right</mat-icon>
++          <mat-icon *ngIf="isExpanded">chevron_left</mat-icon>
++        </button>
++      </mat-list-item>
++      <mat-list-item>
++       <mat-icon mat-list-icon>home</mat-icon>
++         <p matLine *ngIf="isExpanded">Home</p>
++      </mat-list-item>
++    </mat-nav-list>
++  </mat-sidenav>
+ 
+-<!--  <div class="example-sidenav-content">-->
+-<!--    Main content that resizes properly-->
+-<!--  </div>-->
++  <div class="sidenav-content">
++    Main content
++  </div>
+ 
+-<!--</mat-sidenav-container>-->
++</mat-sidenav-container>
+ 
+ 
+-<!--&lt;!&ndash; Copyright 2017 Google Inc. All Rights Reserved.-->
+-<!--    Use of this source code is governed by an MIT-style license that-->
+-<!--    can be found in the LICENSE file at http://angular.io/license &ndash;&gt;-->
++<!-- Copyright 2017 Google Inc. All Rights Reserved.
++    Use of this source code is governed by an MIT-style license that
++    can be found in the LICENSE file at http://angular.io/license -->

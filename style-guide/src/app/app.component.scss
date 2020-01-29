@@ -1,0 +1,72 @@
+//Global styles
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: normal;
+}
+.style-guide-header {
+  font-family: 'Roboto Light', sans-serif
+}
+
+.NPS-title {
+  font-size: 24px;
+  vertical-align:top;
+}
+
+//sidebar
+mat-sidenav-container{
+  height: 100%;
+}
+mat-sidenav  {
+
+  background-color: #ccc;
+}
+#style-guide-header{
+  margin-left: 152px;
+}
+.mat-toolbar {
+  background-color: black;
+  color:white;
+  height: 96px;
+}
+
+//overwrites out of box material theme classes on sidebar
+
+.home {
+  margin-left:-15px!important;
+}
+
+.mat-drawer-side{
+  border: none;
+}
+.mat-drawer-backdrop.mat-drawer-shown {
+  background-color: white;
+}
+.example-container {
+  height: 100%;
+}
+.sidenav-content {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  background-color: #460d0d;
+  color: rgba(0,0,0,0.87);
+}
+
+#forms-icon {
+  margin-left:10px;
+}
+.forms {
+  padding-left:10px;
+}
+
+//UNUSED
+//md-sidenav.md-locked-open {
+//  width: 250px;
+//  min-width: 250px;
+//  max-width: 250px;
+//}
+//mat-sidenav, mat-sidenav-content {
+//  padding:16px;
+//}

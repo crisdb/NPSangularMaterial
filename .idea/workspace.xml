@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="794f6f4f-0a7a-4072-95c2-e45df6ac8b67" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="NPS_StyleGuide" />
+  </component>
+  <component name="ProjectId" id="1WalRvJmfFnNXpKHetINQGVaRlI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="editor.config.ad.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/style-guide/src/app" />
+    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
+    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="ts.external.directory.path" value="$PROJECT_DIR$/style-guide/node_modules/typescript/lib" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/style-guide/src/app/sidenav" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/style-guide/src/app" />
+    </key>
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <treeState>
+            <expand />
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="794f6f4f-0a7a-4072-95c2-e45df6ac8b67" name="Default Changelist" comment="" />
+      <created>1579278949752</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1579278949752</updated>
+      <workItem from="1579278950963" duration="6165000" />
+      <workItem from="1579393947884" duration="143000" />
+      <workItem from="1579394113039" duration="33000" />
+      <workItem from="1579395586811" duration="16000" />
+      <workItem from="1579395616559" duration="2745000" />
+      <workItem from="1579400197116" duration="60000" />
+      <workItem from="1579400349048" duration="377000" />
+      <workItem from="1579625815832" duration="11186000" />
+      <workItem from="1579710080758" duration="3843000" />
+      <workItem from="1579808102675" duration="5336000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="428" y="81" key="#Notifications" timestamp="1579400162343">
+      <screen x="0" y="23" width="1280" height="777" />
+    </state>
+    <state x="428" y="81" key="#Notifications/0.23.1280.777@0.23.1280.777" timestamp="1579400162343" />
+    <state x="328" y="146" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog" timestamp="1579395592223">
+      <screen x="0" y="23" width="1280" height="777" />
+    </state>
+    <state x="328" y="146" key="#com.intellij.openapi.updateSettings.impl.PluginUpdateInfoDialog/0.23.1280.777@0.23.1280.777" timestamp="1579395592223" />
+    <state x="1106" y="-980" width="1720" height="880" key="DiffContextDialog" timestamp="1579633853703">
+      <screen x="1006" y="-1080" width="1920" height="1080" />
+    </state>
+    <state x="1106" y="-980" width="1720" height="880" key="DiffContextDialog/1006.-1080.1920.1080/-943.-1080.1920.1080/0.0.1680.1050@1006.-1080.1920.1080" timestamp="1579633853703" />
+    <state x="1106" y="-959" width="1720" height="862" key="com.intellij.history.integration.ui.views.DirectoryHistoryDialog" timestamp="1579641959930">
+      <screen x="1006" y="-1057" width="1920" height="1057" />
+    </state>
+    <state x="1106" y="-959" width="1720" height="862" key="com.intellij.history.integration.ui.views.DirectoryHistoryDialog/1006.-1057.1920.1057/-943.-1057.1920.1057/0.23.1680.1027@1006.-1057.1920.1057" timestamp="1579641959930" />
+    <state x="1106" y="-980" width="1720" height="880" key="com.intellij.history.integration.ui.views.DirectoryHistoryDialog/1006.-1080.1920.1080/-943.-1080.1920.1080/0.0.1680.1050@1006.-1080.1920.1080" timestamp="1579633882943" />
+    <state x="1106" y="-980" width="1720" height="880" key="com.intellij.history.integration.ui.views.FileHistoryDialog" timestamp="1579633760956">
+      <screen x="1006" y="-1080" width="1920" height="1080" />
+    </state>
+    <state x="1106" y="-980" width="1720" height="880" key="com.intellij.history.integration.ui.views.FileHistoryDialog/1006.-1080.1920.1080/-943.-1057.1920.1057/0.23.1680.1027@1006.-1080.1920.1080" timestamp="1579633760956" />
+    <state x="1106" y="-980" width="1720" height="880" key="com.intellij.history.integration.ui.views.FileHistoryDialog/1006.-1080.1920.1080/-943.-1080.1920.1080/0.0.1680.1050@1006.-1080.1920.1080" timestamp="1579626282602" />
+    <state x="1537" y="-813" width="1031" height="705" key="find.popup" timestamp="1579810857128">
+      <screen x="1006" y="-1057" width="1920" height="1057" />
+    </state>
+    <state x="1537" y="-813" width="1031" height="705" key="find.popup/-943.-1057.1920.1057/1006.-1057.1920.1057/0.23.1680.1027@1006.-1057.1920.1057" timestamp="1579810857128" />
+    <state x="354" y="202" width="687" height="518" key="find.popup/0.23.1280.777@0.23.1280.777" timestamp="1579720952072" />
+    <state x="1532" y="-909" width="1031" height="705" key="find.popup/1006.-1057.1920.1057/-943.-1057.1920.1057/0.23.1680.1027@1006.-1057.1920.1057" timestamp="1579641795179" />
+    <state x="1532" y="-929" width="1031" height="720" key="find.popup/1006.-1080.1920.1080/-943.-1057.1920.1057/0.23.1680.1027@1006.-1080.1920.1080" timestamp="1579632763427" />
+    <state x="1532" y="-929" width="1031" height="720" key="find.popup/1006.-1080.1920.1080/-943.-1080.1920.1080/0.0.1680.1050@1006.-1080.1920.1080" timestamp="1579632468436" />
+    <state x="1449" y="-920" width="1005" height="920" key="search.everywhere.popup" timestamp="1579810311926">
+      <screen x="1006" y="-1057" width="1920" height="1057" />
+    </state>
+    <state x="1449" y="-920" width="1005" height="920" key="search.everywhere.popup/-943.-1057.1920.1057/1006.-1057.1920.1057/0.23.1680.1027@1006.-1057.1920.1057" timestamp="1579810311926" />
+    <state x="295" y="124" width="670" height="676" key="search.everywhere.popup/0.23.1280.777@0.23.1280.777" timestamp="1579399373428" />
+    <state x="1449" y="-920" width="1005" height="920" key="search.everywhere.popup/1006.-1057.1920.1057/-943.-1057.1920.1057/0.23.1680.1027@1006.-1057.1920.1057" timestamp="1579641764250" />
+    <state x="1449" y="-940" width="1005" height="940" key="search.everywhere.popup/1006.-1080.1920.1080/-943.-1080.1920.1080/0.0.1680.1050@1006.-1080.1920.1080" timestamp="1579633051102" />
+  </component>
+</project>
