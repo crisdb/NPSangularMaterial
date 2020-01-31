@@ -12,15 +12,29 @@ body {
   font-size: 24px;
   vertical-align:top;
 }
-
+.home {
+  margin-left:-15px!important;
+}
+#forms-icon {
+  margin-left:10px;
+}
+.forms {
+  padding-left:10px;
+}
 //sidebar
-mat-sidenav-container{
-  height: 100%;
-}
-mat-sidenav  {
 
+.sidenav-content {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
   background-color: #ccc;
+  color: rgba(0,0,0,0.87);
 }
+
+
+
+
 #style-guide-header{
   margin-left: 152px;
 }
@@ -32,34 +46,30 @@ mat-sidenav  {
 
 //overwrites out of box material theme classes on sidebar
 
-.home {
-  margin-left:-15px!important;
+mat-sidenav-container{
+  height: 100%;
 }
-
+mat-sidenav  {
+  background-color: #ccc;
+}
+mat-expansion-panel-header {
+  background-color:#ccc ;
+}
 .mat-drawer-side{
   border: none;
 }
 .mat-drawer-backdrop.mat-drawer-shown {
   background-color: white;
 }
-.example-container {
-  height: 100%;
+.mat-expansion-panel {
+  border-radius: 0;
 }
-.sidenav-content {
-  display: flex;
+.mat-sidenav-container {
   height: 100%;
-  align-items: center;
-  justify-content: center;
-  background-color: #460d0d;
-  color: rgba(0,0,0,0.87);
 }
 
-#forms-icon {
-  margin-left:10px;
-}
-.forms {
-  padding-left:10px;
-}
+
+
 
 //UNUSED
 //md-sidenav.md-locked-open {

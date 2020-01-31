@@ -1,5 +1,4 @@
 <mat-toolbar>
-  <!--  <button (click)="sidenav.toggle()"> </button>-->
   <div id="style-guide-header">
     <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
     class="style-guide-header"> National Park Service </span>
@@ -7,11 +6,11 @@
 </mat-toolbar>
 
 
-<mat-sidenav-container class="example-container" autosize>
+<mat-sidenav-container class="mat-sidenav-container" autosize>
   <mat-sidenav #sidenav class="example-sidenav" mode="side" opened="true">
 
     <mat-nav-list>
-
+<!--      Bars-->
       <mat-list-item>
         <button mat-icon-button (click)="isExpanded = !isExpanded">
           <mat-icon *ngIf="isExpanded">
@@ -23,29 +22,19 @@
         </button>
       </mat-list-item>
 
-      <hr style="width: 95%;border-bottom: 0.2px think #f2f2f2;margin-top:0px;margin-bottom:0px">
+
+      <mat-divider></mat-divider>
+
+<!--      Home  TODO all expanded or closed button-->
 
       <mat-list-item>
         <p matLine *ngIf="isExpanded" class="home">Home</p>
         <mat-icon mat-list-icon>home</mat-icon>
       </mat-list-item>
-
-      <hr style="width: 95%;border-bottom: 0.2px think #f2f2f2;margin-top:0px;margin-bottom:0px">
-
-<!--      <mat-list-item id="forms-icon">-->
-<!--        <mat-icon *ngIf="!isExpanded">-->
-<!--          <fa-icon [icon]="faFileAlt"></fa-icon>-->
-<!--        </mat-icon>-->
-<!--        <hr style="width: 95%;border-bottom: 0.2px think #f2f2f2;margin-top:0px;margin-bottom:0px">-->
-
-<!--        <p *ngIf="isExpanded">-->
-<!--          <fa-icon [icon]="faFileAlt"></fa-icon>-->
-<!--          <span class="forms">Forms</span></p>-->
-<!--      </mat-list-item>-->
-
-
-
   </mat-nav-list>
+
+    <mat-divider></mat-divider>
+
         <mat-expansion-panel>
           <mat-expansion-panel-header>
             <mat-icon *ngIf="!isExpanded">
@@ -55,13 +44,92 @@
               <fa-icon [icon]="faFileAlt"></fa-icon>
               <span class="forms">Forms</span></p>
           </mat-expansion-panel-header>
-
-
-          <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+           <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
         </mat-expansion-panel>
 
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Forms</span></p>
+      </mat-expansion-panel-header>
 
 
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Navigation</span></p>
+      </mat-expansion-panel-header>
+
+
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Layout</span></p>
+      </mat-expansion-panel-header>
+
+
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Buttons & Indicators</span></p>
+      </mat-expansion-panel-header>
+
+
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Popups & Modals</span></p>
+      </mat-expansion-panel-header>
+
+
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
+
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-icon *ngIf="!isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+        </mat-icon>
+        <p *ngIf="isExpanded">
+          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <span class="forms">Data Tables</span></p>
+      </mat-expansion-panel-header>
+
+
+      <p *ngIf="!isExpanded" p>This is the primary content of the panel.</p>
+    </mat-expansion-panel>
 
 
   </mat-sidenav>
