@@ -32,9 +32,6 @@ body {
   color: rgba(0,0,0,0.87);
 }
 
-
-
-
 #style-guide-header{
   margin-left: 152px;
 }
@@ -43,7 +40,9 @@ body {
   color:white;
   height: 96px;
 }
-
+.sub-list {
+  margin-left: -25px;
+}
 //overwrites out of box material theme classes on sidebar
 
 mat-sidenav-container{

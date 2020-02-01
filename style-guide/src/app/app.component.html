@@ -28,17 +28,7 @@
         <mat-icon mat-list-icon>home</mat-icon>
       </mat-list-item>
     </mat-nav-list>
-    <mat-expansion-panel>
-      <mat-expansion-panel-header>
-        <mat-icon *ngIf="!isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
-        </mat-icon>
-        <p *ngIf="isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
-          <span class="forms">Forms</span></p>
-      </mat-expansion-panel-header>
-      <p *ngIf="!isExpanded" p>Content</p>
-    </mat-expansion-panel>
+
 
     <!--Forms-->
     <mat-expansion-panel>
@@ -50,17 +40,52 @@
           <fa-icon [icon]="faFileAlt"></fa-icon>
           <span class="forms">Forms</span></p>
       </mat-expansion-panel-header>
-      <p *ngIf="!isExpanded" p>content</p>
+
+
+      <p *ngIf="isExpanded" p>
+
+        <mat-list class="sub-list">
+        <mat-list-item>
+          Auto Complete
+        </mat-list-item>
+        <mat-list-item>
+         Checkbox
+        </mat-list-item>
+        <mat-list-item>
+          Datepicker
+        </mat-list-item>
+        <mat-list-item>
+          Form Field
+        </mat-list-item>
+        <mat-list-item>
+          Input
+        </mat-list-item>
+        <mat-list-item>
+          Radio Button
+        </mat-list-item>
+        <mat-list-item>
+          Select
+        </mat-list-item>
+        <mat-list-item>
+          Slider
+        </mat-list-item>
+        <mat-list-item>
+          Side Toggle
+        </mat-list-item>
+        </mat-list>
+
+
+      </p>
     </mat-expansion-panel>
 
     <!--Navigation-->
     <mat-expansion-panel>
       <mat-expansion-panel-header>
         <mat-icon *ngIf="!isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faLocationArrow"></fa-icon>
         </mat-icon>
         <p *ngIf="isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faLocationArrow"></fa-icon>
           <span class="forms">Navigation</span></p>
       </mat-expansion-panel-header>
       <p *ngIf="!isExpanded" p>content</p>
@@ -84,10 +109,10 @@
     <mat-expansion-panel>
       <mat-expansion-panel-header>
         <mat-icon *ngIf="!isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faCheck"></fa-icon>
         </mat-icon>
         <p *ngIf="isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faCheck"></fa-icon>
           <span class="forms">Buttons & Indicators</span></p>
       </mat-expansion-panel-header>
       <p *ngIf="!isExpanded" p>content</p>
@@ -97,10 +122,10 @@
     <mat-expansion-panel>
       <mat-expansion-panel-header>
         <mat-icon *ngIf="!isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faWindowRestore"></fa-icon>
         </mat-icon>
         <p *ngIf="isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faWindowRestore"></fa-icon>
           <span class="forms">Popups & Modals</span></p>
       </mat-expansion-panel-header>
 
@@ -111,10 +136,10 @@
     <mat-expansion-panel>
       <mat-expansion-panel-header>
         <mat-icon *ngIf="!isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faTable"></fa-icon>
         </mat-icon>
         <p *ngIf="isExpanded">
-          <fa-icon [icon]="faFileAlt"></fa-icon>
+          <fa-icon [icon]="faTable"></fa-icon>
           <span class="forms">Data Tables</span></p>
       </mat-expansion-panel-header>
       <p *ngIf="!isExpanded" p>content</p>
