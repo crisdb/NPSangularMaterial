@@ -33,19 +33,21 @@
     <!--Forms-->
     <mat-expansion-panel>
       <mat-expansion-panel-header>
-        <mat-icon *ngIf="!isExpanded">
+
+        <mat-icon *ngIf="!isExpanded" [ngClass]="hide">
           <fa-icon [icon]="faFileAlt"></fa-icon>
         </mat-icon>
+
+
         <p *ngIf="isExpanded">
           <fa-icon [icon]="faFileAlt"></fa-icon>
           <span class="forms">Forms</span></p>
       </mat-expansion-panel-header>
 
-
       <p *ngIf="isExpanded" p>
 
         <mat-list class="sub-list">
-        <mat-list-item>
+        <mat-list-item class ="list-margin">
           Auto Complete
         </mat-list-item>
         <mat-list-item>
@@ -74,8 +76,8 @@
         </mat-list-item>
         </mat-list>
 
-
       </p>
+
     </mat-expansion-panel>
 
     <!--Navigation-->
@@ -148,6 +150,6 @@
 
     <!--  End side navigation-->
     <div class="example-sidenav-content">
-     Examples
+content
   </div>
 </mat-sidenav-container>

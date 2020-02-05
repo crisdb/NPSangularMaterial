@@ -16,7 +16,7 @@ import {faTable} from '@fortawesome/free-solid-svg-icons/faTable';
 export class AppComponent {
   title = 'style-guide';
   // opened = 'opened';
-  isExpanded = false;
+  isExpanded = true;
   faBars = faBars;
   faChevronLeft = faChevronLeft;
   faFileAlt = faFileAlt;

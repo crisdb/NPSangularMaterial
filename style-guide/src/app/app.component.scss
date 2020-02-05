@@ -40,8 +40,12 @@ body {
   color:white;
   height: 96px;
 }
-.sub-list {
-  margin-left: -25px;
+.list-margin {
+margin-top: -20px;
+}
+
+.mat-list-base .mat-list-item .mat-list-item-content, .mat-list-base .mat-list-option .mat-list-item-content {
+  margin-top:-15px;
 }
 //overwrites out of box material theme classes on sidebar
 
