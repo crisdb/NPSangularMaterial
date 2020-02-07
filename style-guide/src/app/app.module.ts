@@ -14,15 +14,33 @@ import {
   MatSidenavModule,
   MatFormFieldModule,
   MatSelectModule,
-  MatToolbarModule, MatExpansionModule,
+  MatToolbarModule, MatExpansionModule, MatAutocompleteModule, MAT_FORM_FIELD_DEFAULT_OPTIONS, MatInputModule,
 } from '@angular/material';
 
-import { MatBadgeModule} from "@angular/material/badge";
-
+import { MatBadgeModule} from '@angular/material/badge';
+import { ReactiveFormsModule} from '@angular/forms';
+import { AutocompleteComponent } from './forms/autocomplete/autocomplete.component';
+import { CheckboxComponent } from './forms/checkbox/checkbox.component';
+import { DatepickerComponent } from './forms/datepicker/datepicker.component';
+import { FormfieldComponent } from './forms/formfield/formfield.component';
+import { InputComponent } from './forms/input/input.component';
+import { RadiobuttonComponent } from './forms/radiobutton/radiobutton.component';
+import { SelectComponent } from './forms/select/select.component';
+import { SliderComponent } from './forms/slider/slider.component';
+import { SidetoggleComponent } from './forms/sidetoggle/sidetoggle.component';
 
 @NgModule({
   declarations: [
     AppComponent,
+    AutocompleteComponent,
+    CheckboxComponent,
+    DatepickerComponent,
+    FormfieldComponent,
+    InputComponent,
+    RadiobuttonComponent,
+    SelectComponent,
+    SliderComponent,
+    SidetoggleComponent,
   ],
   imports: [
     BrowserModule,
@@ -40,9 +58,14 @@ import { MatBadgeModule} from "@angular/material/badge";
     MatSelectModule,
     MatSidenavModule,
     MatToolbarModule,
-    MatExpansionModule
+    MatExpansionModule,
+    MatAutocompleteModule,
+    ReactiveFormsModule,
+    MatInputModule
   ],
-  providers: [],
-  bootstrap: [AppComponent]
+  providers: [
+    { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },
+  ],
+  bootstrap: [AppComponent],
 })
 export class AppModule { }
