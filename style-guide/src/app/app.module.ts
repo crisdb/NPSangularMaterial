@@ -28,6 +28,7 @@ import { RadiobuttonComponent } from './forms/radiobutton/radiobutton.component'
 import { SelectComponent } from './forms/select/select.component';
 import { SliderComponent } from './forms/slider/slider.component';
 import { SidetoggleComponent } from './forms/sidetoggle/sidetoggle.component';
+import { FormsComponent } from './forms/forms.component';
 
 @NgModule({
   declarations: [
@@ -41,6 +42,7 @@ import { SidetoggleComponent } from './forms/sidetoggle/sidetoggle.component';
     SelectComponent,
     SliderComponent,
     SidetoggleComponent,
+    FormsComponent,
   ],
   imports: [
     BrowserModule,
