@@ -1,0 +1,83 @@
+.sidenav-container {
+  height: 100%;
+}
+
+.sidenav {
+  width: 200px;
+}
+
+.sidenav .mat-toolbar {
+  background: inherit;
+}
+
+
+#style-guide-header {
+  display: flex;
+}
+
+.NPS-title {
+  font-size: 22px;
+  font-family: 'Roboto Light', sans-serif;
+}
+
+
+mat-sidenav {
+  background-color: #ccc;
+}
+
+mat-expansion-panel-header {
+  background-color: #ccc;
+}
+
+.mat-expansion-panel {
+  background-color: #ccc !important;
+}
+
+.move {
+  padding: 0 0 0 10px!important;
+  width: fit-content;
+}
+
+.mat-drawer-side {
+  border: none;
+}
+
+.mat-drawer-backdrop.mat-drawer-shown {
+  background-color: white;
+}
+
+.mat-drawer-inner-container {
+  min-width: 500px;
+}
+
+.mat-list > mat-list-item.list-margin.mat-list-item > div {
+  margin-left: -10px;
+}
+
+.mat-toolbar.mat-primary {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.mat-toolbar {
+  background-color: black;
+  color: white;
+}
+
+
+#forms-icon {
+  margin-left: 25px;
+}
+
+.forms {
+  padding-left: 18px;
+}
+
+.forms-panel {
+  padding-left: 28px;
+}
+
+.list-margin {
+  margin-top: -20px;
+}

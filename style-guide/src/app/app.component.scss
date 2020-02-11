@@ -4,77 +4,51 @@ body {
   font-family: 'Roboto', sans-serif;
   font-weight: normal;
 }
-.style-guide-header {
-  font-family: 'Roboto Light', sans-serif
+
+.home {
+  margin-left: -15px !important;
 }
 
-.NPS-title {
-  font-size: 24px;
-  vertical-align:top;
-}
-.home {
-  margin-left:-15px!important;
-}
 #forms-icon {
-  margin-left:10px;
+  margin-left: 10px;
 }
+
 .forms {
-  padding-left:10px;
+  padding-left: 10px;
 }
+
 //sidebar
 
-.sidenav-content {
-  display: flex;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  background-color: #ccc;
-  color: rgba(0,0,0,0.87);
-}
 
-#style-guide-header{
-  margin-left: 152px;
-}
-.mat-toolbar {
-  background-color: black;
-  color:white;
-  height: 96px;
-}
 .list-margin {
-margin-top: -20px;
+  margin-top: -20px;
 }
 
 .mat-list-base .mat-list-item .mat-list-item-content, .mat-list-base .mat-list-option .mat-list-item-content {
-  margin-top:-15px;
+  margin-top: -15px;
 }
+
 //overwrites out of box material theme classes on sidebar
 
-mat-sidenav-container{
-  height: 100%;
-}
-mat-sidenav  {
+mat-sidenav {
   background-color: #ccc;
 }
+
 mat-expansion-panel-header {
-  background-color:#ccc ;
+  background-color: #ccc;
 }
+
 .mat-expansion-panel {
-  background-color: #ccc!important;
+  background-color: #ccc !important;
 }
-.mat-drawer-side{
+
+.mat-drawer-side {
   border: none;
 }
+
 .mat-drawer-backdrop.mat-drawer-shown {
   background-color: white;
 }
-.mat-expansion-panel {
-  border-radius: 0;
-}
-.mat-sidenav-container {
-  height: 100%;
-}
-
-
 
 
 //UNUSED

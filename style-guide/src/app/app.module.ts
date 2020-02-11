@@ -7,14 +7,14 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import {
-  MatButtonModule,
-  MatButtonToggleModule,
-  MatIconModule,
-  MatListModule,
-  MatSidenavModule,
-  MatFormFieldModule,
-  MatSelectModule,
-  MatToolbarModule, MatExpansionModule, MatAutocompleteModule, MAT_FORM_FIELD_DEFAULT_OPTIONS, MatInputModule,
+    MatButtonModule,
+    MatButtonToggleModule,
+    MatIconModule,
+    MatListModule,
+    MatSidenavModule,
+    MatFormFieldModule,
+    MatSelectModule,
+    MatToolbarModule, MatExpansionModule, MatAutocompleteModule, MAT_FORM_FIELD_DEFAULT_OPTIONS, MatInputModule, MatGridListModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -29,6 +29,8 @@ import { SelectComponent } from './forms/select/select.component';
 import { SliderComponent } from './forms/slider/slider.component';
 import { SidetoggleComponent } from './forms/sidetoggle/sidetoggle.component';
 import { FormsComponent } from './forms/forms.component';
+import { SchematicNavComponent } from './schematic-nav/schematic-nav.component';
+import { LayoutModule } from '@angular/cdk/layout';
 
 @NgModule({
   declarations: [
@@ -43,28 +45,31 @@ import { FormsComponent } from './forms/forms.component';
     SliderComponent,
     SidetoggleComponent,
     FormsComponent,
+    SchematicNavComponent,
   ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule,
-    BrowserAnimationsModule,
-    FontAwesomeModule,
+    imports: [
+        BrowserModule,
+        AppRoutingModule,
+        BrowserAnimationsModule,
+        FontAwesomeModule,
 
-    MatBadgeModule,
-    MatButtonModule,
-    MatButtonToggleModule,
-    MatIconModule,
-    MatListModule,
-    MatSidenavModule,
-    MatFormFieldModule,
-    MatSelectModule,
-    MatSidenavModule,
-    MatToolbarModule,
-    MatExpansionModule,
-    MatAutocompleteModule,
-    ReactiveFormsModule,
-    MatInputModule
-  ],
+        MatBadgeModule,
+        MatButtonModule,
+        MatButtonToggleModule,
+        MatIconModule,
+        MatListModule,
+        MatSidenavModule,
+        MatFormFieldModule,
+        MatSelectModule,
+        MatSidenavModule,
+        MatToolbarModule,
+        MatExpansionModule,
+        MatAutocompleteModule,
+        ReactiveFormsModule,
+        MatInputModule,
+        MatGridListModule,
+        LayoutModule
+    ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },
   ],

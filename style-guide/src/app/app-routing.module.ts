@@ -1,12 +1,13 @@
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
-import {FormsComponent} from './forms/forms.component';
+import { FormsComponent} from './forms/forms.component';
+import { SchematicNavComponent} from './schematic-nav/schematic-nav.component';
 
 
 const routes: Routes = [
   {
-    path: '#/forms',
-    component: FormsComponent
+    path: '#/schematicNav',
+    component: SchematicNavComponent
   }
 
 ];

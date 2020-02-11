@@ -1,0 +1,84 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-sidenav #drawer class="sidenav" fixedInViewport
+      [attr.role]="(isHandset$ | async) ? 'dialog' : 'navigation'"
+      [mode]="(isHandset$ | async) ? 'over' : 'side'"
+      [opened]="(isHandset$ | async) === false">
+    <mat-toolbar>Menu</mat-toolbar>
+    <mat-nav-list>
+      <mat-expansion-panel>
+        <mat-expansion-panel-header forms-panel>
+          <p> <fa-icon [icon]="faFileAlt"></fa-icon>
+            <span class="forms">Forms</span></p>
+        </mat-expansion-panel-header>
+        <p class="move">
+          <mat-list class="sub-list">
+            <mat-list-item class="list-margin">
+              Auto Complete
+            </mat-list-item>
+            <mat-list-item>
+              Checkbox
+            </mat-list-item>
+            <mat-list-item>
+              Datepicker
+            </mat-list-item>
+            <mat-list-item>
+              Form Field
+            </mat-list-item>
+            <mat-list-item>
+              Input
+            </mat-list-item>
+            <mat-list-item>
+              Radio Button
+            </mat-list-item>
+
+            <mat-list-item>
+              Select
+            </mat-list-item>
+            <mat-list-item>
+              Slider
+            </mat-list-item>
+            <mat-list-item>
+              Side Toggle
+            </mat-list-item>
+          </mat-list>
+
+        </p>
+
+      </mat-expansion-panel>
+
+
+
+
+
+
+
+
+
+
+
+      <a mat-list-item href="#">Link 2</a>
+
+
+
+
+      <a mat-list-item href="#">Link 3</a>
+    </mat-nav-list>
+  </mat-sidenav>
+  <mat-sidenav-content>
+    <mat-toolbar color="primary">
+      <button
+        type="button"
+        aria-label="Toggle sidenav"
+        mat-icon-button
+        (click)="drawer.toggle()"
+        *ngIf="isHandset$ | async">
+        <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
+      </button>
+      <span>  <div id="style-guide-header">
+    <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
+        class="style-guide-header"> National Park Service </span>
+  </div></span>
+    </mat-toolbar>
+    <!-- Add Content Here -->
+  </mat-sidenav-content>
+</mat-sidenav-container>
