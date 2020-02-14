@@ -11,6 +11,7 @@
 }
 .panel-title {
   padding-left: 10px;
+  font-size: 12px;
 }
 .sidenav-container {
   height: 100%;
@@ -28,6 +29,10 @@ mat-sidenav, mat-expansion-panel-header, .mat-expansion-panel {
   background-color: #ccc;
 }
 
+mat-expansion-panel-header {
+  padding: 0 19px;
+}
+
 .mat-expansion-panel {
   box-shadow: none;
   border-radius: 0;
@@ -42,16 +47,17 @@ mat-sidenav, mat-expansion-panel-header, .mat-expansion-panel {
 .mat-drawer-inner-container {
   min-width: 500px;
 }
-.mat-expansion-panel {
-  width: 500px;
+
+.mat-drawer-side {
+  border: none;
 }
+
 .mat-form-field {
   background-color: red;
   width: 500px;
 }
 .mat-list-base {
   padding-top: 0px;
-
   .mat-list-item .mat-list-item-content {
     background-color: red;
     width: 500px;
@@ -61,8 +67,10 @@ mat-sidenav, mat-expansion-panel-header, .mat-expansion-panel {
 .mat-list > mat-list-item.list-margin.mat-list-item > div {
   margin-left: -10px;
 }
-.mat-drawer-side {
-  border: none;
+
+.mat-list-base .mat-list-item {
+  font-size: 12px;
+  padding-left: 5px;
 }
 
 .mat-toolbar {

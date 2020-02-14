@@ -3,10 +3,12 @@
                [attr.role]="(isHandset$ | async) ? 'dialog' : 'navigation'"
                [mode]="(isHandset$ | async) ? 'over' : 'side'"
                [opened]="(isHandset$ | async) === false">
-    <mat-toolbar><div>
-      <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
-      class="NPS-title"> National Park Service </span>
-    </div></mat-toolbar>
+    <mat-toolbar>
+      <div>
+        <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
+        class="NPS-title"> National Park Service </span>
+      </div>
+    </mat-toolbar>
     <mat-nav-list>
       <mat-expansion-panel adjust>
         <mat-expansion-panel-header panel-title-panel>
@@ -49,7 +51,7 @@
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <i class="fas fa-location-arrow"></i>
-        <span class="panel-title">Navigation</span>
+          <span class="panel-title">Navigation</span>
         </mat-expansion-panel-header>
         <mat-list class="sub-list">
           <mat-list-item class="list-margin">
@@ -74,7 +76,7 @@
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <fa-icon [icon]="faCheck"></fa-icon>
-          <span class="panel-title">Buttons & Indicators</span>
+          <span class="panel-title butIn">Buttons & Indicators</span>
         </mat-expansion-panel-header>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
@@ -94,10 +96,10 @@
           <span class="panel-title">Data Tables</span>
         </mat-expansion-panel-header>
       </mat-expansion-panel>
-
-
+      <mat-divider></mat-divider>
     </mat-nav-list>
   </mat-sidenav>
+  <!--  sidenav content-->
   <mat-sidenav-content>
     <mat-toolbar color="primary">
       <button
@@ -106,10 +108,12 @@
         mat-icon-button
         (click)="drawer.toggle()"
         *ngIf="isHandset$ | async">
-        <mat-icon aria-label="Side nav toggle icon"><div id="style-guide-header">
-          <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
-          class="NPS-title"> LOGO of App </span>
-        </div></mat-icon>
+        <mat-icon aria-label="Side nav toggle icon">
+          <div id="style-guide-header">
+            <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
+            class="NPS-title"> LOGO of App </span>
+          </div>
+        </mat-icon>
       </button>
       <span>  </span>
     </mat-toolbar>
