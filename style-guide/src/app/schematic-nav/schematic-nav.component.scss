@@ -1,83 +1,81 @@
-.sidenav-container {
-  height: 100%;
-}
-
-.sidenav {
-  width: 200px;
-}
-
-.sidenav .mat-toolbar {
-  background: inherit;
-}
-
-
-#style-guide-header {
-  display: flex;
-}
-
-.NPS-title {
-  font-size: 22px;
-  font-family: 'Roboto Light', sans-serif;
-}
-
-
-mat-sidenav {
-  background-color: #ccc;
-}
-
-mat-expansion-panel-header {
-  background-color: #ccc;
-}
-
-.mat-expansion-panel {
-  background-color: #ccc !important;
-}
-
-.move {
-  padding: 0 0 0 10px!important;
-  width: fit-content;
-}
-
-.mat-drawer-side {
-  border: none;
-}
-
-.mat-drawer-backdrop.mat-drawer-shown {
-  background-color: white;
-}
-
-.mat-drawer-inner-container {
-  min-width: 500px;
-}
-
-.mat-list > mat-list-item.list-margin.mat-list-item > div {
-  margin-left: -10px;
-}
-
-.mat-toolbar.mat-primary {
-  position: sticky;
-  top: 0;
-  z-index: 1;
-}
-
-.mat-toolbar {
-  background-color: black;
-  color: white;
-}
-
-
-#forms-icon {
-  margin-left: 25px;
-}
-
-.forms {
-  padding-left: 18px;
-}
-
 .forms-panel {
   padding-left: 28px;
 }
 
 .list-margin {
   margin-top: -20px;
+}
+.NPS-title {
+  font-size: 16px;
+  font-family: 'Roboto Light', sans-serif;
+}
+.panel-title {
+  padding-left: 10px;
+}
+.sidenav-container {
+  height: 100%;
+}
+.sidenav {
+  width: 200px;
+}
+#style-guide-header {
+  display: flex;
+}
+
+//overwrites out of box material theme classes on sidebar
+
+mat-sidenav, mat-expansion-panel-header, .mat-expansion-panel {
+  background-color: #ccc;
+}
+
+.mat-expansion-panel {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.mat-content {
+  padding-top:5px;
+}
+.mat-drawer-backdrop.mat-drawer-shown {
+  background-color: white;
+}
+.mat-drawer-inner-container {
+  min-width: 500px;
+}
+.mat-expansion-panel {
+  width: 500px;
+}
+.mat-form-field {
+  background-color: red;
+  width: 500px;
+}
+.mat-list-base {
+  padding-top: 0px;
+
+  .mat-list-item .mat-list-item-content {
+    background-color: red;
+    width: 500px;
+  }
+}
+
+.mat-list > mat-list-item.list-margin.mat-list-item > div {
+  margin-left: -10px;
+}
+.mat-drawer-side {
+  border: none;
+}
+
+.mat-toolbar {
+  &.mat-primary {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  background-color: black;
+  color: white;
+}
+ //Mat Side bar FA icons are 1px off
+mat-expansion-panel-header .fas {
+  padding-top:1px;
 }
