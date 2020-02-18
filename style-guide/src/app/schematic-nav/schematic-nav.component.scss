@@ -5,20 +5,25 @@
 .list-margin {
   margin-top: -20px;
 }
+
 .NPS-title {
   font-size: 16px;
   font-family: 'Roboto Light', sans-serif;
 }
+
 .panel-title {
   padding-left: 10px;
   font-size: 12px;
 }
+
 .sidenav-container {
   height: 100%;
 }
+
 .sidenav {
   width: 200px;
 }
+
 #style-guide-header {
   display: flex;
 }
@@ -39,11 +44,13 @@ mat-expansion-panel-header {
 }
 
 .mat-content {
-  padding-top:5px;
+  padding-top: 5px;
 }
+
 .mat-drawer-backdrop.mat-drawer-shown {
   background-color: white;
 }
+
 .mat-drawer-inner-container {
   min-width: 500px;
 }
@@ -56,8 +63,10 @@ mat-expansion-panel-header {
   background-color: red;
   width: 500px;
 }
+
 .mat-list-base {
   padding-top: 0px;
+
   .mat-list-item .mat-list-item-content {
     background-color: red;
     width: 500px;
@@ -83,7 +92,8 @@ mat-expansion-panel-header {
   background-color: black;
   color: white;
 }
- //Mat Side bar FA icons are 1px off
+
+//Mat Side bar FA icons are 1px off
 mat-expansion-panel-header .fas {
-  padding-top:1px;
+  padding-top: 1px;
 }
