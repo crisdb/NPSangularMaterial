@@ -4,11 +4,21 @@
 
 .list-margin {
   margin-top: -20px;
+  margin-left: 200px;
 }
 
 .NPS-title {
-  font-size: 16px;
-  font-family: 'Roboto Light', sans-serif;
+  font-size: 11px;
+  font-family: 'Roboto', sans-serif;
+  padding-left: 15px;
+  margin-top: 5px;
+}
+
+.NISC {
+  font-size: 11px;
+  padding-left: 15px;
+  margin-top: 5px;
+  font-family: 'Roboto Bold', sans-serif;
 }
 
 .panel-title {
@@ -26,9 +36,19 @@
 
 #style-guide-header {
   display: flex;
+  margin-top: -10px;
+  margin-left: -5px;
+}
+
+#style-guide-header1 {
+  display: flex;
 }
 
 //overwrites out of box material theme classes on sidebar
+
+.list-text-expansion-alignment {
+  padding-left: 24px;
+}
 
 mat-sidenav, mat-expansion-panel-header, .mat-expansion-panel {
   background-color: #ccc;
@@ -59,6 +79,16 @@ mat-expansion-panel-header {
   border: none;
 }
 
+.mat-list-base .mat-list-item, .mat-list-base .mat-list-option {
+  display: block;
+  height: 48px;
+  -webkit-tap-highlight-color: transparent;
+  padding: 0;
+  margin-left: -20px;
+  width: 200px !important;
+
+}
+
 .mat-form-field {
   background-color: red;
   width: 500px;
@@ -67,19 +97,22 @@ mat-expansion-panel-header {
 .mat-list-base {
   padding-top: 0px;
 
-  .mat-list-item .mat-list-item-content {
-    background-color: red;
-    width: 500px;
-  }
 }
 
-.mat-list > mat-list-item.list-margin.mat-list-item > div {
-  margin-left: -10px;
+
+.mat-list-text {
+  margin-left: 50px;
+  padding-left: 40px !important;
+}
+
+.mat-list-base .mat-list-item .mat-list-item-content {
+  width: 200px;
+  padding: 0;
 }
 
 .mat-list-base .mat-list-item {
   font-size: 12px;
-  padding-left: 5px;
+  padding: 0;
 }
 
 .mat-toolbar {
@@ -97,3 +130,4 @@ mat-expansion-panel-header {
 mat-expansion-panel-header .fas {
   padding-top: 1px;
 }
+

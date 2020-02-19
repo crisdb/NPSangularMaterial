@@ -1,61 +1,75 @@
+<!--Please note: this side navigation is not out of the box, it has the expansion panel inside. -->
+<!--For basic side nav implementation use a generated mat component.-->
+
+
 <mat-sidenav-container class="sidenav-container">
   <mat-sidenav #drawer class="sidenav" fixedInViewport
                [attr.role]="(isHandset$ | async) ? 'dialog' : 'navigation'"
                [mode]="(isHandset$ | async) ? 'over' : 'side'"
                [opened]="(isHandset$ | async) === false">
-<!--    Toolbar Top-->
+    <!--    Toolbar Top-->
     <mat-toolbar>
-      <div>
+      <div id="style-guide-header1">
         <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
         class="NPS-title"> National Park Service </span>
       </div>
     </mat-toolbar>
 
-<!--    Side Navigation Start-->
+    <!--    Side Navigation Start-->
     <mat-nav-list>
       <mat-expansion-panel>
 
-<!--    Forms-->
+        <!--    Forms-->
         <mat-expansion-panel-header>
           <fa-icon [icon]="faFileAlt"></fa-icon>
           <span class="panel-title">Forms</span>
         </mat-expansion-panel-header>
         <mat-list class="sub-list">
           <mat-list-item class="list-margin">
-            Auto Complete
+            <span class="list-text-expansion-alignment"> Auto Complete</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Checkbox
+            <span class="list-text-expansion-alignment">Checkbox</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Datepicker
+            <span class="list-text-expansion-alignment">Datepicker</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Form Field
+            <span class="list-text-expansion-alignment">Form Field</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Input
+            <span class="list-text-expansion-alignment">Input</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Radio Button
+            <span class="list-text-expansion-alignment">Radio Button</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Select
+            <span class="list-text-expansion-alignment"> Select</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Slider
+            <span class="list-text-expansion-alignment">Slider</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Side Toggle
+            <span class="list-text-expansion-alignment">Side Toggle</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Select
+            <span class="list-text-expansion-alignment">Select</span>
+
           </mat-list-item>
         </mat-list>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
 
-<!--    Navigation-->
+      <!--    Navigation-->
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <i class="fas fa-location-arrow"></i>
@@ -63,19 +77,22 @@
         </mat-expansion-panel-header>
         <mat-list class="sub-list">
           <mat-list-item class="list-margin">
-            Menu
+            <span class="list-text-expansion-alignment">Menu</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Sidenav
+            <span class="list-text-expansion-alignment"> Sidenav</span>
+
           </mat-list-item>
           <mat-list-item class="list-margin">
-            Toolbar
+            <span class="list-text-expansion-alignment">Toolbar</span>
+
           </mat-list-item>
         </mat-list>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
 
-<!--    Layout-->
+      <!--    Layout-->
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <i class="fas fa-line-columns"></i>
@@ -108,82 +125,95 @@
       </mat-expansion-panel>
       <mat-divider></mat-divider>
 
- <!--    Buttons & Indicators-->
+      <!--    Buttons & Indicators-->
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <fa-icon [icon]="faCheck"></fa-icon>
           <span class="panel-title butIn">Buttons & Indicators</span>
         </mat-expansion-panel-header>
         <mat-list-item class="list-margin">
-          Button
+          <span class="list-text-expansion-alignment">Button</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
-          Button Toggle
+          <span class="list-text-expansion-alignment">Button Toggle</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
-          Badge
+          <span class="list-text-expansion-alignment">Badge</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
-          Chips
+          <span class="list-text-expansion-alignment">Chips</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
-          Icon
+          <span class="list-text-expansion-alignment"> Icon</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Progress Spinner
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Progress Bar
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Ripples
         </mat-list-item>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
 
-<!--    Popups & Modals-->
+      <!--    Popups & Modals-->
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <fa-icon [icon]="faWindowRestore"></fa-icon>
           <span class="panel-title">Popups & Modals</span>
         </mat-expansion-panel-header>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Button Sheet
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Dialog
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Snackbar (toaster)
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Tooltip
         </mat-list-item>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
 
-<!--    Data Tables-->
+      <!--    Data Tables-->
       <mat-expansion-panel>
         <mat-expansion-panel-header>
           <fa-icon [icon]="faTable"></fa-icon>
           <span class="panel-title">Data Tables</span>
         </mat-expansion-panel-header>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Paginator
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Sort Header
         </mat-list-item>
         <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Button</span>
           Table
         </mat-list-item>
       </mat-expansion-panel>
       <mat-divider></mat-divider>
     </mat-nav-list>
   </mat-sidenav>
-<!--    Side Navigation Enc-->
-
-
+  <!--    Side Navigation Enc-->
 
   <mat-sidenav-content>
     <mat-toolbar color="primary">
@@ -195,8 +225,8 @@
         *ngIf="isHandset$ | async">
         <mat-icon aria-label="Side nav toggle icon">
           <div id="style-guide-header">
-            <img src="../assets/arrowhead-logo.svg" alt="NPS logo"><span
-            class="NPS-title"> LOGO of App </span>
+            <img src="../assets/arrowhead-logo.svg" alt="NPS logo"> <span class="bold NISC">NISC</span><span
+            class="NPS-title"> Application Style Guide</span>
           </div>
         </mat-icon>
       </button>
