@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { AutocompleteComponent } from './autocomplete/autocomplete.component';
+import { CheckboxComponent} from './checkbox/checkbox.component';
 
 @Component({
   selector: 'app-forms',

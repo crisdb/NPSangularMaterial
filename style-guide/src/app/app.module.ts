@@ -14,7 +14,13 @@ import {
     MatSidenavModule,
     MatFormFieldModule,
     MatSelectModule,
-    MatToolbarModule, MatExpansionModule, MatAutocompleteModule, MAT_FORM_FIELD_DEFAULT_OPTIONS, MatInputModule, MatGridListModule,
+    MatToolbarModule,
+    MatExpansionModule,
+    MatAutocompleteModule,
+    MAT_FORM_FIELD_DEFAULT_OPTIONS,
+    MatInputModule,
+    MatGridListModule,
+    MatCheckboxModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -68,7 +74,8 @@ import { LayoutModule } from '@angular/cdk/layout';
         ReactiveFormsModule,
         MatInputModule,
         MatGridListModule,
-        LayoutModule
+        LayoutModule,
+        MatCheckboxModule
     ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },
