@@ -2,11 +2,6 @@
   padding-left: 28px;
 }
 
-.list-margin {
-  margin-top: -20px;
-  margin-left: 200px;
-}
-
 .NPS-title {
   font-size: 11px;
   font-family: 'Roboto', sans-serif;
@@ -81,12 +76,16 @@ mat-expansion-panel-header {
 
 .mat-list-base .mat-list-item, .mat-list-base .mat-list-option {
   display: block;
-  height: 48px;
+  height: 50px;
   -webkit-tap-highlight-color: transparent;
   padding: 0;
   margin-left: -20px;
   width: 200px !important;
+}
 
+.list-margin {
+  margin-top: -20px;
+  margin-left: 200px;
 }
 
 .mat-form-field {
@@ -131,3 +130,6 @@ mat-expansion-panel-header .fas {
   padding-top: 1px;
 }
 
+.mat-list-item-ripple {
+  height: 30px;
+}
