@@ -72,7 +72,7 @@ import {FormsModule} from '@angular/forms';
     MatSidenavModule,
     MatFormFieldModule,
     MatSelectModule,
-    MatSidenavModule,git
+    MatSidenavModule,
     MatToolbarModule,
     MatExpansionModule,
     MatAutocompleteModule,
