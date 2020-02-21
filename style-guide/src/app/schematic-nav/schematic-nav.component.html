@@ -1,5 +1,6 @@
 <!--Please note: this side navigation is not out of the box, it has the expansion panel inside. -->
 <!--For basic side nav implementation use a generated mat component.-->
+<!--For the expanded list to be clickable surround it with <mat-nav-list>-->
 
 
 <mat-sidenav-container class="sidenav-container">
@@ -16,121 +17,127 @@
     </mat-toolbar>
 
     <!--    Side Navigation Start-->
-    <mat-nav-list>
-      <mat-expansion-panel>
+    <mat-expansion-panel>
 
-        <!--    Forms-->
-        <mat-expansion-panel-header>
-          <fa-icon [icon]="faFileAlt"></fa-icon>
-          <span class="panel-title">Forms</span>
-        </mat-expansion-panel-header>
-        <mat-list class="sub-list">
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment"> Auto Complete</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Checkbox</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Datepicker</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Form Field</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Input</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Radio Button</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment"> Select</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Slider</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Side Toggle</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Select</span>
-
-          </mat-list-item>
-        </mat-list>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
-
-      <!--    Navigation-->
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <i class="fas fa-location-arrow"></i>
-          <span class="panel-title">Navigation</span>
-        </mat-expansion-panel-header>
-        <mat-list class="sub-list">
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Menu</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment"> Sidenav</span>
-
-          </mat-list-item>
-          <mat-list-item class="list-margin">
-            <span class="list-text-expansion-alignment">Toolbar</span>
-
-          </mat-list-item>
-        </mat-list>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
-
-      <!--    Layout-->
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <i class="fas fa-line-columns"></i>
-          <span class="panel-title">Layout</span>
-        </mat-expansion-panel-header>
+      <!--    Forms-->
+      <mat-expansion-panel-header>
+        <fa-icon [icon]="faFileAlt"></fa-icon>
+        <span class="panel-title">Forms</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
         <mat-list-item class="list-margin">
-          Card
+          <span class="list-text-expansion-alignment"> Auto Complete</span>
+
         </mat-list-item>
         <mat-list-item class="list-margin">
-          Divider
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          Expansion Panel
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          Grid List
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          List
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          Stepper
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          Tabs
-        </mat-list-item>
-        <mat-list-item class="list-margin">
-          Tree
-        </mat-list-item>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
+          <span class="list-text-expansion-alignment">Checkbox</span>
 
-      <!--    Buttons & Indicators-->
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <fa-icon [icon]="faCheck"></fa-icon>
-          <span class="panel-title butIn">Buttons & Indicators</span>
-        </mat-expansion-panel-header>
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Datepicker</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Form Field</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Input</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Radio Button</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Select</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Slider</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Side Toggle</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Select</span>
+
+        </mat-list-item>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
+
+    <!--    Navigation-->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <i class="fas fa-location-arrow"></i>
+        <span class="panel-title">Navigation</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Menu</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Sidenav</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">Toolbar</span>
+
+        </mat-list-item>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
+
+    <!--    Layout-->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <i class="fas fa-line-columns"></i>
+        <span class="panel-title">Layout</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Card</span>
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Divider</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Expansion Panel</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Grid List</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment">List</span>
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Stepper</span>
+
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Tabs</span>
+        </mat-list-item>
+        <mat-list-item class="list-margin">
+          <span class="list-text-expansion-alignment"> Tree</span>
+        </mat-list-item>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
+
+    <!--    Buttons & Indicators-->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <fa-icon [icon]="faCheck"></fa-icon>
+        <span class="panel-title">Buttons & Indicators</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
         <mat-list-item class="list-margin">
           <span class="list-text-expansion-alignment">Button</span>
 
@@ -163,15 +170,17 @@
           <span class="list-text-expansion-alignment"> Ripples</span>
 
         </mat-list-item>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
 
-      <!--    Popups & Modals-->
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <fa-icon [icon]="faWindowRestore"></fa-icon>
-          <span class="panel-title">Popups & Modals</span>
-        </mat-expansion-panel-header>
+    <!--    Popups & Modals-->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <fa-icon [icon]="faWindowRestore"></fa-icon>
+        <span class="panel-title">Popups & Modals</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
         <mat-list-item class="list-margin">
           <span class="list-text-expansion-alignment"> Button Sheet</span>
 
@@ -188,15 +197,17 @@
           <span class="list-text-expansion-alignment">Tooltip</span>
 
         </mat-list-item>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
 
-      <!--    Data Tables-->
-      <mat-expansion-panel>
-        <mat-expansion-panel-header>
-          <fa-icon [icon]="faTable"></fa-icon>
-          <span class="panel-title">Data Tables</span>
-        </mat-expansion-panel-header>
+    <!--    Data Tables-->
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <fa-icon [icon]="faTable"></fa-icon>
+        <span class="panel-title">Data Tables</span>
+      </mat-expansion-panel-header>
+      <mat-list class="sub-list">
         <mat-list-item class="list-margin">
           <span class="list-text-expansion-alignment">Paginator</span>
 
@@ -209,9 +220,9 @@
           <span class="list-text-expansion-alignment">Table</span>
 
         </mat-list-item>
-      </mat-expansion-panel>
-      <mat-divider></mat-divider>
-    </mat-nav-list>
+      </mat-list>
+    </mat-expansion-panel>
+    <mat-divider></mat-divider>
   </mat-sidenav>
   <!--    Side Navigation Enc-->
 
@@ -234,5 +245,5 @@
     </mat-toolbar>
 
     <app-forms></app-forms>
-      </mat-sidenav-content>
+  </mat-sidenav-content>
 </mat-sidenav-container>

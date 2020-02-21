@@ -15,9 +15,9 @@ export class AutocompleteComponent implements OnInit {
 
   myControl = new FormControl();
   options: User[] = [
-    {name: 'Mary'},
-    {name: 'Shelley'},
-    {name: 'Igor'}
+    {name: 'Yellowstone'},
+    {name: 'Organ Pipe'},
+    {name: 'Everglades'}
   ];
   filteredOptions: Observable<User[]>;
 
