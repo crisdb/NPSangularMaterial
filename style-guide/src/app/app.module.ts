@@ -22,7 +22,7 @@ import {
   MatGridListModule,
   MatCheckboxModule,
   MatDatepickerModule,
-  MatNativeDateModule,
+  MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -82,7 +82,10 @@ import {FormsModule} from '@angular/forms';
     LayoutModule,
     MatCheckboxModule,
     MatDatepickerModule,
-    MatNativeDateModule
+    MatNativeDateModule,
+    MatRadioModule,
+    MatSliderModule,
+    MatSlideToggleModule
   ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },

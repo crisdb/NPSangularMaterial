@@ -1,1 +1,8 @@
-<p>select works!</p>
+<mat-form-field>
+  <mat-label>Favorite Park</mat-label>
+  <mat-select>
+    <mat-option *ngFor="let park of parks" [value]="parks.value">
+      {{park.viewValue}}
+    </mat-option>
+  </mat-select>
+</mat-form-field>
