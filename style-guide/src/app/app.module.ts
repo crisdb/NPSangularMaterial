@@ -40,6 +40,9 @@ import { FormsComponent } from './forms/forms.component';
 import { SchematicNavComponent } from './schematic-nav/schematic-nav.component';
 import { LayoutModule } from '@angular/cdk/layout';
 import {FormsModule} from '@angular/forms';
+import { ButtonsComponent } from './buttons/buttons.component';
+import { ButtonsInteractionsComponent } from './buttons-interactions/buttons-interactions.component';
+import { DatatablesComponent } from './datatables/datatables.component';
 
 
 @NgModule({
@@ -55,7 +58,10 @@ import {FormsModule} from '@angular/forms';
     SliderComponent,
     SidetoggleComponent,
     FormsComponent,
-    SchematicNavComponent
+    SchematicNavComponent,
+    ButtonsComponent,
+    ButtonsInteractionsComponent,
+    DatatablesComponent
   ],
   imports: [
     BrowserModule,
