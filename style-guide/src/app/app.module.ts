@@ -43,6 +43,10 @@ import {FormsModule} from '@angular/forms';
 import { ButtonsComponent } from './buttons/buttons.component';
 import { ButtonsInteractionsComponent } from './buttons-interactions/buttons-interactions.component';
 import { DatatablesComponent } from './datatables/datatables.component';
+import { LayoutComponent } from './layout/layout.component';
+import { NavigationComponent } from './navigation/navigation.component';
+import { StyleGuideComponent } from './style-guide/style-guide.component';
+import { PopupsComponent } from './popups/popups.component';
 
 
 @NgModule({
@@ -61,7 +65,11 @@ import { DatatablesComponent } from './datatables/datatables.component';
     SchematicNavComponent,
     ButtonsComponent,
     ButtonsInteractionsComponent,
-    DatatablesComponent
+    DatatablesComponent,
+    LayoutComponent,
+    NavigationComponent,
+    StyleGuideComponent,
+    PopupsComponent
   ],
   imports: [
     BrowserModule,

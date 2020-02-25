@@ -1,15 +1,25 @@
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
-import { FormsComponent} from './forms/forms.component';
-import { SchematicNavComponent} from './schematic-nav/schematic-nav.component';
+import {ButtonsComponent} from './buttons/buttons.component';
+import {ButtonsInteractionsComponent} from './buttons-interactions/buttons-interactions.component';
+import {DatatablesComponent} from './datatables/datatables.component';
+import {NavigationComponent} from './navigation/navigation.component';
+import {LayoutComponent} from './layout/layout.component';
+import {StyleGuideComponent} from './style-guide/style-guide.component';
+import {PopupsComponent} from './popups/popups.component';
+import {FormsComponent} from './forms/forms.component';
 
 
 const routes: Routes = [
-  {
-    path: '#/schematicNav',
-    component: SchematicNavComponent
-  }
 
+  { path: 'buttons', component: ButtonsComponent },
+  { path: 'button-interactions', component: ButtonsInteractionsComponent },
+  { path: 'datatables', component: DatatablesComponent },
+  { path: 'forms', component: FormsComponent},
+  { path: 'layout', component: LayoutComponent },
+  { path: 'popups', component: PopupsComponent},
+  { path: 'style-guide', component: StyleGuideComponent},
+  { path: 'navigation', component: NavigationComponent}
 ];
 
 @NgModule({
