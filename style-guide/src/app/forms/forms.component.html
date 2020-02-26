@@ -1,5 +1,8 @@
 <mat-grid-list cols="4" rowHeight="100px" gutterSize="55px">
-  <mat-grid-tile
+  <mat-grid-tile class="grid-tile"   [colspan] = "2"
+                    [rowspan] = "1"
+
+
     *ngFor="let tile of tiles"
     [colspan]="tile.cols"
     [rowspan]="tile.rows"
@@ -8,54 +11,21 @@
     <app-autocomplete *ngIf="tile.componentName === 'autocomplete'"></app-autocomplete>
     <app-checkbox *ngIf="tile.componentTwo === 'checkbox'"> </app-checkbox>
 
-    <app-datepicker *ngIf="tile.componentName === 'datepicker'"></app-datepicker>
-    <app-formfield *ngIf="tile.componentTwo === 'formfield'"> </app-formfield>
+    <app-datepicker *ngIf="tile.componentThree === 'datepicker'"></app-datepicker>
+    <app-formfield *ngIf="tile.componentFour === 'formfield'"> </app-formfield>
 
 
-    <app-input *ngIf="tile.componentName === 'input'"></app-input>
-    <app-radiobutton *ngIf="tile.componentTwo ==='radiobutton'"></app-radiobutton>
+    <app-input *ngIf="tile.componentFive === 'input'"></app-input>
+    <app-radiobutton *ngIf="tile.componentSix ==='radiobutton'"></app-radiobutton>
 
-    <app-select *ngIf="tile.componentName === 'select'"></app-select>
-    <app-slider *ngIf="tile.componentTwo ==='slider'"></app-slider>
+    <app-select *ngIf="tile.componentSeven === 'select'"></app-select>
+    <app-slider *ngIf="tile.componentEight ==='slider'"></app-slider>
 
-    <app-sidetoggle *ngIf="tile.componentName === 'sidetoggle'"></app-sidetoggle>
+    <app-sidetoggle *ngIf="tile.componentNine === 'slidetoggle'"></app-sidetoggle>
+    <div></div>
 
     <mat-grid-tile-header>
       <h3> {{tile.headertext}} </h3>
     </mat-grid-tile-header>
   </mat-grid-tile>
-</mat-grid-list>
-
-
-
-
-
-<mat-grid-list cols="4" rowHeight="1:1" gutterSize="1px">
-
-  <mat-grid-tile>Auto Complete</mat-grid-tile>
-  <mat-grid-tile><app-autocomplete></app-autocomplete></mat-grid-tile>
-
-  <mat-grid-tile>Checkbox</mat-grid-tile>
-  <mat-grid-tile><app-checkbox></app-checkbox></mat-grid-tile>
-
-  <mat-grid-tile>Date Picker</mat-grid-tile>
-  <mat-grid-tile><app-datepicker></app-datepicker></mat-grid-tile>
-
-  <mat-grid-tile>Form Field</mat-grid-tile>
-  <mat-grid-tile><app-formfield></app-formfield></mat-grid-tile>
-
-  <mat-grid-tile>Input</mat-grid-tile>
-  <mat-grid-tile><app-input></app-input></mat-grid-tile>
-
-  <mat-grid-tile>Radio Button</mat-grid-tile>
-  <mat-grid-tile><app-radiobutton></app-radiobutton></mat-grid-tile>
-
-  <mat-grid-tile>Select</mat-grid-tile>
-  <mat-grid-tile><app-select></app-select></mat-grid-tile>
-
-  <mat-grid-tile>Slider</mat-grid-tile>
-  <mat-grid-tile><app-slider></app-slider></mat-grid-tile>
-
-  <mat-grid-tile>Side Toggle</mat-grid-tile>
-  <mat-grid-tile><app-sidetoggle></app-sidetoggle></mat-grid-tile>
 </mat-grid-list>
