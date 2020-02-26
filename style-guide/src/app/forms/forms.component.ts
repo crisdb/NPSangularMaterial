@@ -1,6 +1,12 @@
 import { Component, OnInit } from '@angular/core';
-import { AutocompleteComponent } from './autocomplete/autocomplete.component';
-import { CheckboxComponent} from './checkbox/checkbox.component';
+
+export interface Tile {
+  color: string;
+  cols: number;
+  rows: number;
+  text: string;
+  headertext: string;
+}
 
 @Component({
   selector: 'app-forms',
@@ -9,9 +15,13 @@ import { CheckboxComponent} from './checkbox/checkbox.component';
 })
 export class FormsComponent implements OnInit {
 
-  constructor() { }
-
-  ngOnInit() {
+  ngOnInit(): void {
   }
+  tiles: Tile[] = [
+    {text: 'One', cols: 4, rows: 1, color: 'lightblue', headertext: 'Header1'},
+    {text: 'Two', cols: 4, rows: 1, color: 'lightgreen', headertext: 'Header2'},
+    {text: 'Three', cols: 4, rows: 1, color: 'lightpink', headertext: 'Header3'},
+    {text: 'Four', cols: 4, rows: 1, color: '#DDBDF1', headertext: 'Header4'},
+  ];
 
 }
