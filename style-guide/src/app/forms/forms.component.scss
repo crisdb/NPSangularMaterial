@@ -1,11 +1,16 @@
 .mat-grid-tile {
   font-size:12px!important;
+  height: 400px;
 }
-.mat-grid-tile .mat-figure {
-  text-align: left;
-  justify-content: left!important;
-}
+//.mat-grid-tile .mat-figure {
+//  text-align: left;
+//  justify-content: left!important;
+//}
 
 .mat-grid-list{
   margin: 48px;
  }
+mat-grid-tile .mat-figure {
+  justify-content: flex-start !important ;
+  align-items: flex-start !important;
+}
