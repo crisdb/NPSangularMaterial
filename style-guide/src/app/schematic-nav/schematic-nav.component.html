@@ -2,7 +2,6 @@
 <!--For basic side nav implementation use a generated mat component.-->
 <!--For the expanded list to be clickable surround it with <mat-nav-list>-->
 
-
 <mat-sidenav-container class="sidenav-container">
   <mat-sidenav #drawer class="sidenav" fixedInViewport
                [attr.role]="(isHandset$ | async) ? 'dialog' : 'navigation'"
@@ -233,9 +232,6 @@
           </div>
         </mat-icon>
       </button>
-      <!--      <span>  <a mat-list-item routerLink="/style-guide" >-->
-      <!--      <mat-icon>assignment_ind</mat-icon> <span class="nav-caption">Owner Actions</span>-->
-      <!--  </a> </span>-->
     </mat-toolbar>
 
     <router-outlet></router-outlet>
