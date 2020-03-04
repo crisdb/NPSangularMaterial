@@ -7,22 +7,22 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import {
-    MatButtonModule,
-    MatButtonToggleModule,
-    MatIconModule,
-    MatListModule,
-    MatSidenavModule,
-    MatFormFieldModule,
-    MatSelectModule,
-    MatToolbarModule,
-    MatExpansionModule,
-    MatAutocompleteModule,
-    MAT_FORM_FIELD_DEFAULT_OPTIONS,
-    MatInputModule,
-    MatGridListModule,
-    MatCheckboxModule,
-    MatDatepickerModule,
-    MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule, MatTableModule, MatMenuModule,
+  MatButtonModule,
+  MatButtonToggleModule,
+  MatIconModule,
+  MatListModule,
+  MatSidenavModule,
+  MatFormFieldModule,
+  MatSelectModule,
+  MatToolbarModule,
+  MatExpansionModule,
+  MatAutocompleteModule,
+  MAT_FORM_FIELD_DEFAULT_OPTIONS,
+  MatInputModule,
+  MatGridListModule,
+  MatCheckboxModule,
+  MatDatepickerModule,
+  MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule, MatTableModule, MatMenuModule, MatCardModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -50,9 +50,9 @@ import { PopupsComponent } from './popups/popups.component';
 import { MenuComponent } from './navigation/menu/menu.component';
 import { SidenavComponent } from './navigation/sidenav/sidenav.component';
 import { ToolbarComponent } from './navigation/toolbar/toolbar.component';
-import { CardComponent } from './card/card.component';
-import { DividerComponent } from './divider/divider.component';
-import { ExpansionPanelComponent } from './expansion-panel/expansion-panel.component';
+import { CardComponent } from './layout/card/card.component';
+import { DividerComponent } from './layout/divider/divider.component';
+import { ExpansionPanelComponent } from './layout/expansion-panel/expansion-panel.component';
 import { StepperComponent } from './layout/stepper/stepper.component';
 import { TabsComponent } from './layout/tabs/tabs.component';
 
@@ -87,38 +87,39 @@ import { TabsComponent } from './layout/tabs/tabs.component';
     StepperComponent,
     TabsComponent
   ],
-    imports: [
-        BrowserModule,
-        AppRoutingModule,
-        BrowserAnimationsModule,
-        FontAwesomeModule,
-        FormsModule,
+  imports: [
+    BrowserModule,
+    AppRoutingModule,
+    BrowserAnimationsModule,
+    FontAwesomeModule,
+    FormsModule,
 
-        MatBadgeModule,
-        MatButtonModule,
-        MatButtonToggleModule,
-        MatIconModule,
-        MatListModule,
-        MatSidenavModule,
-        MatFormFieldModule,
-        MatSelectModule,
-        MatSidenavModule,
-        MatToolbarModule,
-        MatExpansionModule,
-        MatAutocompleteModule,
-        ReactiveFormsModule,
-        MatInputModule,
-        MatGridListModule,
-        LayoutModule,
-        MatCheckboxModule,
-        MatDatepickerModule,
-        MatNativeDateModule,
-        MatRadioModule,
-        MatSliderModule,
-        MatSlideToggleModule,
-        MatTableModule,
-        MatMenuModule
-    ],
+    MatBadgeModule,
+    MatButtonModule,
+    MatButtonToggleModule,
+    MatIconModule,
+    MatListModule,
+    MatSidenavModule,
+    MatFormFieldModule,
+    MatSelectModule,
+    MatSidenavModule,
+    MatToolbarModule,
+    MatExpansionModule,
+    MatAutocompleteModule,
+    ReactiveFormsModule,
+    MatInputModule,
+    MatGridListModule,
+    LayoutModule,
+    MatCheckboxModule,
+    MatDatepickerModule,
+    MatNativeDateModule,
+    MatRadioModule,
+    MatSliderModule,
+    MatSlideToggleModule,
+    MatTableModule,
+    MatMenuModule,
+    MatCardModule
+  ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },
   ],
