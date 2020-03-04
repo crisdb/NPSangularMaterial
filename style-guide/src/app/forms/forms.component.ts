@@ -25,7 +25,6 @@ export class FormsComponent implements OnInit {
     components.push('checkbox');
     components.push('datepicker');
     components.push('formfield');
-    components.push('input');
     components.push('radiobutton');
     components.push('select');
     components.push('slider');
@@ -45,12 +44,8 @@ export class FormsComponent implements OnInit {
         const headerText = 'Date Picker';
         this.setTile('#ccc', 4, headerText, 'example', 1, component);
       }
-      if (component === 'datepicker') {
+      if (component === 'formfield') {
         const headerText = 'Form Field';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
-      }
-      if (component === 'input') {
-        const headerText = 'Input';
         this.setTile('#ccc', 4, headerText, 'example', 1, component);
       }
       if (component === 'radiobutton') {

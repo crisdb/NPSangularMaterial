@@ -22,7 +22,7 @@ import {
     MatGridListModule,
     MatCheckboxModule,
     MatDatepickerModule,
-    MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule, MatTableModule,
+    MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule, MatTableModule, MatMenuModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -39,7 +39,7 @@ import { SidetoggleComponent } from './forms/sidetoggle/sidetoggle.component';
 import { FormsComponent } from './forms/forms.component';
 import { SchematicNavComponent } from './schematic-nav/schematic-nav.component';
 import { LayoutModule } from '@angular/cdk/layout';
-import {FormsModule} from '@angular/forms';
+import { FormsModule} from '@angular/forms';
 import { ButtonsComponent } from './buttons/buttons.component';
 import { ButtonsInteractionsComponent } from './buttons-interactions/buttons-interactions.component';
 import { DatatablesComponent } from './datatables/datatables.component';
@@ -47,6 +47,14 @@ import { LayoutComponent } from './layout/layout.component';
 import { NavigationComponent } from './navigation/navigation.component';
 import { StyleGuideComponent } from './style-guide/style-guide.component';
 import { PopupsComponent } from './popups/popups.component';
+import { MenuComponent } from './navigation/menu/menu.component';
+import { SidenavComponent } from './navigation/sidenav/sidenav.component';
+import { ToolbarComponent } from './navigation/toolbar/toolbar.component';
+import { CardComponent } from './card/card.component';
+import { DividerComponent } from './divider/divider.component';
+import { ExpansionPanelComponent } from './expansion-panel/expansion-panel.component';
+import { StepperComponent } from './layout/stepper/stepper.component';
+import { TabsComponent } from './layout/tabs/tabs.component';
 
 
 @NgModule({
@@ -69,7 +77,15 @@ import { PopupsComponent } from './popups/popups.component';
     LayoutComponent,
     NavigationComponent,
     StyleGuideComponent,
-    PopupsComponent
+    PopupsComponent,
+    MenuComponent,
+    SidenavComponent,
+    ToolbarComponent,
+    CardComponent,
+    DividerComponent,
+    ExpansionPanelComponent,
+    StepperComponent,
+    TabsComponent
   ],
     imports: [
         BrowserModule,
@@ -100,7 +116,8 @@ import { PopupsComponent } from './popups/popups.component';
         MatRadioModule,
         MatSliderModule,
         MatSlideToggleModule,
-        MatTableModule
+        MatTableModule,
+        MatMenuModule
     ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },
