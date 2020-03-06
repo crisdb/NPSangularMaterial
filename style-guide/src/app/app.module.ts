@@ -71,7 +71,6 @@ import { ProgressBarComponent } from './buttons-interactions/progress-bar/progre
 import { BottomSheetComponent } from './popups/bottom-sheet/bottom-sheet.component';
 import { DialogComponent } from './popups/dialog/dialog.component';
 import { SnackbarComponent } from './popups/snackbar/snackbar.component';
-import { TooltipComponent } from './popups/tooltip/tooltip.component';
 import { PaginatorComponent } from './datatables/paginator/paginator.component';
 import { SortHeaderComponent } from './datatables/sort-header/sort-header.component';
 import { TableComponent } from './datatables/table/table.component';
@@ -115,7 +114,6 @@ import { TableComponent } from './datatables/table/table.component';
     BottomSheetComponent,
     DialogComponent,
     SnackbarComponent,
-    TooltipComponent,
     PaginatorComponent,
     SortHeaderComponent,
     TableComponent
