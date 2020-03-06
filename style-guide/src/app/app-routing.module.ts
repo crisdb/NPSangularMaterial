@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
-import {ButtonsComponent} from './buttons/buttons.component';
+import {ButtonsComponent} from './buttons-interactions/buttons/buttons.component';
 import {ButtonsInteractionsComponent} from './buttons-interactions/buttons-interactions.component';
 import {DatatablesComponent} from './datatables/datatables.component';
 import {NavigationComponent} from './navigation/navigation.component';

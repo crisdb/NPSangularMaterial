@@ -34,35 +34,35 @@ export class FormsComponent implements OnInit {
     components.forEach(component => {
       if (component === 'autocomplete') {
         const headerText = 'Auto Complete';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'checkbox') {
         const headerText = 'Checkbox';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'datepicker') {
         const headerText = 'Date Picker';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'formfield') {
         const headerText = 'Form Field';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'radiobutton') {
         const headerText = 'Radio Button';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'select') {
         const headerText = 'Select';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'slider') {
         const headerText = 'Slider';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
       if (component === 'slidetoggle') {
         const headerText = 'Slide Toggle';
-        this.setTile('#ccc', 4, headerText, 'example', 1, component);
+        this.setTile('#ccc', 4, headerText, '', 1, component);
       }
     });
   }

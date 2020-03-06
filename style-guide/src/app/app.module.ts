@@ -22,7 +22,14 @@ import {
   MatGridListModule,
   MatCheckboxModule,
   MatDatepickerModule,
-  MatNativeDateModule, MatRadioModule, MatSliderModule, MatSlideToggleModule, MatTableModule, MatMenuModule, MatCardModule,
+  MatNativeDateModule,
+  MatRadioModule,
+  MatSliderModule,
+  MatSlideToggleModule,
+  MatTableModule,
+  MatMenuModule,
+  MatCardModule,
+  MatStepperModule, MatTabsModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -40,7 +47,7 @@ import { FormsComponent } from './forms/forms.component';
 import { SchematicNavComponent } from './schematic-nav/schematic-nav.component';
 import { LayoutModule } from '@angular/cdk/layout';
 import { FormsModule} from '@angular/forms';
-import { ButtonsComponent } from './buttons/buttons.component';
+import { ButtonsComponent } from './buttons-interactions/buttons/buttons.component';
 import { ButtonsInteractionsComponent } from './buttons-interactions/buttons-interactions.component';
 import { DatatablesComponent } from './datatables/datatables.component';
 import { LayoutComponent } from './layout/layout.component';
@@ -55,6 +62,19 @@ import { DividerComponent } from './layout/divider/divider.component';
 import { ExpansionPanelComponent } from './layout/expansion-panel/expansion-panel.component';
 import { StepperComponent } from './layout/stepper/stepper.component';
 import { TabsComponent } from './layout/tabs/tabs.component';
+import { ButtonToggleComponent } from './buttons-interactions/button-toggle/button-toggle.component';
+import { BadgeComponent } from './buttons-interactions/badge/badge.component';
+import { ChipsComponent } from './buttons-interactions/chips/chips.component';
+import { IconComponent } from './buttons-interactions/icon/icon.component';
+import { ProgressSpinnerComponent } from './buttons-interactions/progress-spinner/progress-spinner.component';
+import { ProgressBarComponent } from './buttons-interactions/progress-bar/progress-bar.component';
+import { BottomSheetComponent } from './popups/bottom-sheet/bottom-sheet.component';
+import { DialogComponent } from './popups/dialog/dialog.component';
+import { SnackbarComponent } from './popups/snackbar/snackbar.component';
+import { TooltipComponent } from './popups/tooltip/tooltip.component';
+import { PaginatorComponent } from './datatables/paginator/paginator.component';
+import { SortHeaderComponent } from './datatables/sort-header/sort-header.component';
+import { TableComponent } from './datatables/table/table.component';
 
 
 @NgModule({
@@ -85,7 +105,20 @@ import { TabsComponent } from './layout/tabs/tabs.component';
     DividerComponent,
     ExpansionPanelComponent,
     StepperComponent,
-    TabsComponent
+    TabsComponent,
+    ButtonToggleComponent,
+    BadgeComponent,
+    ChipsComponent,
+    IconComponent,
+    ProgressSpinnerComponent,
+    ProgressBarComponent,
+    BottomSheetComponent,
+    DialogComponent,
+    SnackbarComponent,
+    TooltipComponent,
+    PaginatorComponent,
+    SortHeaderComponent,
+    TableComponent
   ],
   imports: [
     BrowserModule,
@@ -118,7 +151,9 @@ import { TabsComponent } from './layout/tabs/tabs.component';
     MatSlideToggleModule,
     MatTableModule,
     MatMenuModule,
-    MatCardModule
+    MatCardModule,
+    MatStepperModule,
+    MatTabsModule
   ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },

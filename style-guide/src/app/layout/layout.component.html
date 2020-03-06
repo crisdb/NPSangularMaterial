@@ -1,9 +1,46 @@
-<mat-grid-list cols="3" rowHeight="1:1" gutterSize="55px">
+<mat-grid-list cols="2" rowHeight="2:1" gutterSize="55px">
+
+    <mat-grid-tile>
+    <app-card></app-card>
+    <mat-grid-tile-header>
+      <h3> Card </h3>
+    </mat-grid-tile-header>
+</mat-grid-tile>
+
+  <mat-grid-tile>
+    <app-divider></app-divider>
+    <mat-grid-tile-header>
+      <h3> Divider </h3>
+    </mat-grid-tile-header>
+  </mat-grid-tile>
+
+  <mat-grid-tile>
+    <app-expansion-panel></app-expansion-panel>
+    <mat-grid-tile-header>
+      <h3> Expansion </h3>
+    </mat-grid-tile-header>
+  </mat-grid-tile>
+</mat-grid-list>
+
+
+<mat-grid-list cols="2" rowHeight="1:1" gutterSize="55px">
+
+
+<mat-grid-tile>
+  <div class ="tryme">
+    <app-stepper></app-stepper>
+    <mat-grid-tile-header>
+      <h3> Stepper </h3>
+    </mat-grid-tile-header>
+  </div>
+  </mat-grid-tile>
 
 
   <mat-grid-tile>
-    <mat-card></mat-card>
+    <app-tabs></app-tabs>
+    <mat-grid-tile-header>
+      <h3> Tabs</h3>
+    </mat-grid-tile-header>
+  </mat-grid-tile>
 
-
-</mat-grid-tile>
 </mat-grid-list>
