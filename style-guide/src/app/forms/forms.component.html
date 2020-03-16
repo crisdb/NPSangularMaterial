@@ -1,5 +1,4 @@
 <mat-grid-list cols="4" rowHeight="1:1" gutterSize="55px">
-
   <mat-grid-tile class="grid-tile"
                  [colspan]="2"
                  [rowspan]="1"
@@ -8,7 +7,7 @@
                  [rowspan]="tile.rows"
                  [style.background]="tile.color">
     {{tile.text}}
-    <app-checkbox *ngIf="tile.componentName === 'checkbox'"></app-checkbox>
+    <app-checkbox *ngIf="tile.componentName === 'checkbox'"> </app-checkbox>
 
     <app-autocomplete *ngIf="tile.componentName === 'autocomplete'"></app-autocomplete>
     <app-checkbox *ngIf="tile.componentName === 'checkbox'"></app-checkbox>

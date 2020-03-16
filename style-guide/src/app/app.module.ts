@@ -29,7 +29,7 @@ import {
   MatTableModule,
   MatMenuModule,
   MatCardModule,
-  MatStepperModule, MatTabsModule,
+  MatStepperModule, MatTabsModule, MatChipsModule, MatProgressSpinnerModule, MatDialogModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -62,18 +62,14 @@ import { DividerComponent } from './layout/divider/divider.component';
 import { ExpansionPanelComponent } from './layout/expansion-panel/expansion-panel.component';
 import { StepperComponent } from './layout/stepper/stepper.component';
 import { TabsComponent } from './layout/tabs/tabs.component';
-import { ButtonToggleComponent } from './buttons-interactions/button-toggle/button-toggle.component';
-import { BadgeComponent } from './buttons-interactions/badge/badge.component';
 import { ChipsComponent } from './buttons-interactions/chips/chips.component';
-import { IconComponent } from './buttons-interactions/icon/icon.component';
 import { ProgressSpinnerComponent } from './buttons-interactions/progress-spinner/progress-spinner.component';
-import { ProgressBarComponent } from './buttons-interactions/progress-bar/progress-bar.component';
-import { BottomSheetComponent } from './popups/bottom-sheet/bottom-sheet.component';
-import { DialogComponent } from './popups/dialog/dialog.component';
 import { SnackbarComponent } from './popups/snackbar/snackbar.component';
-import { PaginatorComponent } from './datatables/paginator/paginator.component';
+import { PaginatorComponent, } from './datatables/paginator/paginator.component';
 import { SortHeaderComponent } from './datatables/sort-header/sort-header.component';
 import { TableComponent } from './datatables/table/table.component';
+import { DialogComponent } from './popups/dialog/dialog.component';
+
 
 
 @NgModule({
@@ -105,18 +101,17 @@ import { TableComponent } from './datatables/table/table.component';
     ExpansionPanelComponent,
     StepperComponent,
     TabsComponent,
-    ButtonToggleComponent,
-    BadgeComponent,
     ChipsComponent,
-    IconComponent,
     ProgressSpinnerComponent,
-    ProgressBarComponent,
-    BottomSheetComponent,
-    DialogComponent,
     SnackbarComponent,
     PaginatorComponent,
     SortHeaderComponent,
-    TableComponent
+    TableComponent,
+    DialogComponent,
+
+  ],
+  entryComponents: [
+    DialogComponent
   ],
   imports: [
     BrowserModule,
@@ -151,7 +146,10 @@ import { TableComponent } from './datatables/table/table.component';
     MatMenuModule,
     MatCardModule,
     MatStepperModule,
-    MatTabsModule
+    MatTabsModule,
+    MatChipsModule,
+    MatProgressSpinnerModule,
+    MatDialogModule
   ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },

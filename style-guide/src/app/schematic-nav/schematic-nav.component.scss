@@ -142,6 +142,9 @@ mat-expansion-panel-header .fas {
   height: 30px;
 }
 .panel-title:hover{
-  color:darkblue;
-  font-weight: bold;
+  color:white;
 }
+fa-icon, .fas {
+  color:black;
+}
+
