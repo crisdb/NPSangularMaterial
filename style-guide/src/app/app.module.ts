@@ -5,6 +5,7 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import { FlexLayoutModule } from '@angular/flex-layout';
 
 import {
   MatButtonModule,
@@ -119,7 +120,7 @@ import { DialogComponent } from './popups/dialog/dialog.component';
     BrowserAnimationsModule,
     FontAwesomeModule,
     FormsModule,
-
+    FlexLayoutModule,
     MatBadgeModule,
     MatButtonModule,
     MatButtonToggleModule,

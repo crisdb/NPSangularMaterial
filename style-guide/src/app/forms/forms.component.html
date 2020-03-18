@@ -1,28 +1,34 @@
-<mat-grid-list cols="4" rowHeight="1:1" gutterSize="55px">
-  <mat-grid-tile class="grid-tile"
-                 [colspan]="2"
-                 [rowspan]="1"
-                 *ngFor="let tile of tiles"
-                 [colspan]="tile.cols"
-                 [rowspan]="tile.rows"
-                 [style.background]="tile.color">
-    {{tile.text}}
-    <app-checkbox *ngIf="tile.componentName === 'checkbox'"> </app-checkbox>
+<div class="container">
+  <h1>Form Elements</h1>
+  <h4>Using Material to style Form Elements
+  </h4>
+  <div class="flex-container" fxLayout="column">
+    <mat-card class="child-1">
+      <mat-grid-list cols="2" rowHeight="175px" gutterSize="55px">
+        <mat-grid-tile class="grid-tile"
+                       *ngFor="let tile of tiles"
+                       [rowspan]="tile.rows"
+                       [style.background]="tile.color">
+          {{tile.text}}
+          <app-autocomplete *ngIf="tile.componentName === 'autocomplete'" class="spacing"></app-autocomplete>
+          <app-checkbox *ngIf="tile.componentName === 'checkbox'" ></app-checkbox>
 
-    <app-autocomplete *ngIf="tile.componentName === 'autocomplete'"></app-autocomplete>
-    <app-checkbox *ngIf="tile.componentName === 'checkbox'"></app-checkbox>
+          <app-datepicker *ngIf="tile.componentName === 'datepicker'"></app-datepicker>
+          <app-formfield *ngIf="tile.componentName === 'formfield'"></app-formfield>
 
-    <app-datepicker *ngIf="tile.componentName === 'datepicker'"></app-datepicker>
-    <app-formfield *ngIf="tile.componentName === 'formfield'"></app-formfield>
+          <app-radiobutton *ngIf="tile.componentName ==='radiobutton'"></app-radiobutton>
+          <app-select *ngIf="tile.componentName === 'select'"></app-select>
 
-    <app-radiobutton *ngIf="tile.componentName ==='radiobutton'"></app-radiobutton>
-    <app-select *ngIf="tile.componentName === 'select'"></app-select>
+          <app-slider *ngIf="tile.componentName ==='slider'"></app-slider>
+          <app-sidetoggle *ngIf="tile.componentName === 'slidetoggle'"></app-sidetoggle>
 
-    <app-slider *ngIf="tile.componentName ==='slider'"></app-slider>
-    <app-sidetoggle *ngIf="tile.componentName === 'slidetoggle'"></app-sidetoggle>
+          <mat-grid-tile-header>
+            <h3> {{tile.headerText}} </h3>
+          </mat-grid-tile-header>
+        </mat-grid-tile>
+      </mat-grid-list>
+    </mat-card>
+    <mat-card class="child-3">3. Three</mat-card>
+  </div>
+</div>
 
-    <mat-grid-tile-header>
-      <h3> {{tile.headerText}} </h3>
-    </mat-grid-tile-header>
-  </mat-grid-tile>
-</mat-grid-list>
