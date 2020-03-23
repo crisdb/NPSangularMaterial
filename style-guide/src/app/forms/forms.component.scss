@@ -11,12 +11,34 @@ mat-grid-tile .mat-figure {
 mat-grid-tile {
   border-radius: 4px !important;
 }
-.child-1{
-}
-
 .container{
   margin: 15px;
 }
 .spacing {
   padding-top:50px;
+}
+
+
+//FlexGrid
+.parent {height: 100px;   margin: 15px;}
+.left   {background-color: cyan;}
+.right  {background-color: yellow;}
+
+
+mat-card {
+  margin: 20px;
+}
+
+.flex-card-height {
+  height: 175px;
+
+}
+.example-radio-group {
+  display: flex;
+  flex-direction: row;
+  margin: 15px 0;
+}
+
+.example-radio-button {
+  margin: 5px;
 }

@@ -1,27 +1,32 @@
-The properties for buttons that show a status such as 'warn' or, 'primary', 'accent', or 'warn', all use themed colors. <br>
-Any component can call the NISC SASS color theme file to assign the correct properties. <br>
-Below are several examples of Angular Material Interactive buttons that have been themed.
+<div class="container">
 
+  <h1>Buttons and Interactions</h1>
+  <h4>Using Angular Material to style Button Elements
+  </h4>
+  <mat-card>
 
-<mat-grid-list cols="2" rowHeight="1:1" gutterSize="55px">
+<mat-grid-list cols="2" rowHeight="2:1" gutterSize="55px">
+  <mat-grid-tile>
+    <app-chips></app-chips>
+    <mat-grid-tile-header>
+      <h3> Chips </h3>
+    </mat-grid-tile-header>
+  </mat-grid-tile>
+
+  <mat-grid-tile>
+    <app-progress-spinner></app-progress-spinner>
+    <mat-grid-tile-header>
+      <h3> Progress Spinner </h3>
+    </mat-grid-tile-header>
+  </mat-grid-tile>
+
   <mat-grid-tile>
     <app-buttons> </app-buttons>
     <mat-grid-tile-header>
-      <h3> Buttons</h3>
+      <h3> Buttons </h3>
     </mat-grid-tile-header>
   </mat-grid-tile>
 </mat-grid-list>
-<mat-grid-list cols="2" rowHeight="1:1" gutterSize="55px">
-<mat-grid-tile>
-  <app-chips></app-chips>
-  <mat-grid-tile-header>
-    <h3> Chips</h3>
-  </mat-grid-tile-header>
-</mat-grid-tile>
-<mat-grid-tile>
-  <app-progress-spinner></app-progress-spinner>
-  <mat-grid-tile-header>
-    <h3>Progress Spinner</h3>
-  </mat-grid-tile-header>
-</mat-grid-tile>
-</mat-grid-list>
+
+</mat-card>
+</div>

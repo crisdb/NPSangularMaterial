@@ -5,9 +5,14 @@ mat-grid-tile .mat-figure {
   justify-content: flex-start !important ;
   align-items: flex-start !important;
 
+}
+mat-grid-tile {
+  background: rgb(239, 239, 239);
 
 }
 mat-grid-tile {
-  background: rgb(204, 204, 204);
-  max-height: 300px;
+  border-radius: 4px !important;
+}
+.container{
+  margin: 15px;
 }

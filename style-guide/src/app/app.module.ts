@@ -30,7 +30,7 @@ import {
   MatTableModule,
   MatMenuModule,
   MatCardModule,
-  MatStepperModule, MatTabsModule, MatChipsModule, MatProgressSpinnerModule, MatDialogModule,
+  MatStepperModule, MatTabsModule, MatChipsModule, MatProgressSpinnerModule, MatDialogModule, MatPaginatorModule, MatSortModule,
 } from '@angular/material';
 
 import { MatBadgeModule} from '@angular/material/badge';
@@ -109,6 +109,7 @@ import { DialogComponent } from './popups/dialog/dialog.component';
     SortHeaderComponent,
     TableComponent,
     DialogComponent,
+    TableComponent,
 
   ],
   entryComponents: [
@@ -150,7 +151,9 @@ import { DialogComponent } from './popups/dialog/dialog.component';
     MatTabsModule,
     MatChipsModule,
     MatProgressSpinnerModule,
-    MatDialogModule
+    MatDialogModule,
+    MatPaginatorModule,
+    MatSortModule
   ],
   providers: [
     { provide: MAT_FORM_FIELD_DEFAULT_OPTIONS, useValue: { appearance: 'fill' } },

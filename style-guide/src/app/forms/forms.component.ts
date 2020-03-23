@@ -2,6 +2,7 @@ import {Component, OnInit} from '@angular/core';
 const DIRECTIONS = ['row', 'row-reverse', 'column', 'column-reverse'];
 export interface ITile {
   color: string;
+  cols: number;
   headerText: string;
   rows: number;
   text: string;
@@ -36,43 +37,44 @@ export class FormsComponent implements OnInit {
     components.forEach(component => {
       if (component === 'autocomplete') {
         const headerText = 'Auto Complete';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'checkbox') {
         const headerText = 'Checkbox';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'datepicker') {
         const headerText = 'Date Picker';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'formfield') {
         const headerText = 'Form Field';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'radiobutton') {
         const headerText = 'Radio Button';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'select') {
         const headerText = 'Select';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'slider') {
         const headerText = 'Slider';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
       if (component === 'slidetoggle') {
         const headerText = 'Slide Toggle';
-        this.setTile('#ccc', headerText, '', 1, component);
+        this.setTile('rgb(239, 239, 239)', 4, headerText, '', 1, component);
       }
     });
   }
 
   // tslint:disable-next-line:max-line-length
-  setTile(color: string, headerText: string, text: string, rows: number, componentName: string) {
+  setTile(color: string, cols: number, headerText: string, text: string, rows: number, componentName: string) {
     const tile = {
       color,
+      cols,
       headerText,
       text,
       rows,

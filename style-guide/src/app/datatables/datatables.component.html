@@ -1,1 +1,32 @@
-<p>datatables works!</p>
+<div class="container">
+
+  <h1>Data Tables</h1>
+  <h4>Using Angular Material to style Data Tables
+  </h4>
+  <mat-card>
+
+    <mat-grid-list cols="2" rowHeight="2:1" gutterSize="55px">
+      <mat-grid-tile>
+        <app-paginator></app-paginator>
+        <mat-grid-tile-header>
+          <h3> Paginator </h3>
+        </mat-grid-tile-header>
+      </mat-grid-tile>
+
+      <mat-grid-tile>
+        <app-sort-header></app-sort-header>
+        <mat-grid-tile-header>
+          <h3> Sort Header </h3>
+        </mat-grid-tile-header>
+      </mat-grid-tile>
+
+      <mat-grid-tile>
+        <app-table> </app-table>
+        <mat-grid-tile-header>
+          <h3> Table </h3>
+        </mat-grid-tile-header>
+      </mat-grid-tile>
+    </mat-grid-list>
+
+  </mat-card>
+</div>

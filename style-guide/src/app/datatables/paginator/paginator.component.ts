@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-
+import {PageEvent} from '@angular/material/paginator';
 @Component({
   selector: 'app-paginator',
   templateUrl: './paginator.component.html',
@@ -7,9 +7,21 @@ import { Component, OnInit } from '@angular/core';
 })
 export class PaginatorComponent implements OnInit {
 
-  constructor() { }
+// MatPaginator Inputs
+  length = 100;
+  pageSize = 10;
+  pageSizeOptions: number[] = [5, 10, 25, 100];
 
-  ngOnInit() {
+  // MatPaginator Output
+  pageEvent: PageEvent;
+
+  setPageSizeOptions(setPageSizeOptionsInput: string) {
+    if (setPageSizeOptionsInput) {
+      this.pageSizeOptions = setPageSizeOptionsInput.split(',').map(str => +str);
+    }
+  }
+
+  ngOnInit(): void {
   }
 
 }

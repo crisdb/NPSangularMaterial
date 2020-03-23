@@ -1,0 +1,25 @@
+.mat-grid-list{
+  margin: 20px;
+}
+mat-grid-tile .mat-figure {
+  justify-content: flex-start!important ;
+  align-items: flex-start!important;
+  height: 300px!important;
+
+}
+
+mat-grid-tile {
+  border-radius: 4px !important;
+}
+.container{
+  margin: 15px;
+}
+.spacing {
+  padding-top:50px;
+}
+
+
+mat-grid-tile {
+  background: rgb(239, 239, 239);
+  max-height: 300px;
+}
